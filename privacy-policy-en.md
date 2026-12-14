@@ -1,6 +1,6 @@
 # myandemy.ai Privacy Policy
 
-Last Updated: November 20, 2026
+Last Updated: December 14, 2026
 
 Myandemy Japan Inc. ("we," "us," or "our") operates myandemy.ai (the "Service"). This Privacy Policy explains how we collect, use, disclose, and protect your personal information when you use our Service.
 
@@ -85,10 +85,10 @@ When you use the AI Tutor feature, the text and voice data you input are sent to
 
 ### 3.4 Who Can See Your AI Tutor Conversations
 
-Your AI Tutor conversations include the messages you send, files and images you attach, and the title of each conversation, which is taken from your first message.
+Your AI Tutor conversations include the messages you send, files and images you attach, and the title of each conversation, which may be generated from a message you send.
 
 - **You** can see your own conversations in the app.
-- **Organizations you join** (such as your school or company) cannot see the content of your conversations, including their titles. Their administrators may see aggregate usage only, such as the number of conversations and messages.
+- **Organizations you join** (such as your school or company) cannot see the content of your conversations, including their titles. Depending on their role, administrators may see usage totals, such as conversation and message counts. For learners they manage, they may also access individual session details, including the session, learner and tutor IDs and when the session started.
 - **Myandemy staff** can access conversation content only when necessary to respond to your support request, investigate security incidents or misuse, or fix problems in the Service. Access is limited to authorized staff.
 
 ## 4. Disclosure to Third Parties
@@ -102,6 +102,7 @@ You can join an organization (such as a school or company) in the Service, for e
 - Profile information (such as your name, email address, and the information in your profile)
 - Learning history, progress, and results
 - Event registrations and attendance
+- AI Tutor usage and session details described in Section 3.4
 
 They cannot see the content of your AI Tutor conversations (see Section 3.4). When you leave an organization, its administrators no longer have access to this information through the Service.
 
